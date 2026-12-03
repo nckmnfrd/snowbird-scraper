@@ -7,59 +7,59 @@
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder Conveyor",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Baldy",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Chickadee",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Chickadee Conveyor",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Gad 2",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Gadzoom",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Mid-Gad",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Mineral Basin",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Peruvian",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Peruvian Tunnel",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Wilbere",
-      "status": "On Hold"
+      "status": "Open"
     }
   ],
   "trails": []
