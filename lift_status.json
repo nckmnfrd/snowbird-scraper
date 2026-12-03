@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-03T22:20:43.825739+00:00",
+  "updated_at_utc": "2026-12-03T22:31:27.657182+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -11,7 +11,7 @@
     },
     {
       "name": "Baby Thunder",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Baby Thunder Conveyor",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Gad 2",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Gadzoom",
