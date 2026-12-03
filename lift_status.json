@@ -1,65 +1,65 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-03T22:01:22.033790+00:00",
+  "updated_at_utc": "2026-12-03T22:20:43.825739+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "On Hold"
-    },
-    {
-      "name": "Baby Thunder",
-      "status": "On Hold"
-    },
-    {
-      "name": "Baby Thunder Conveyor",
-      "status": "On Hold"
-    },
-    {
-      "name": "Baldy",
-      "status": "On Hold"
-    },
-    {
-      "name": "Chickadee",
-      "status": "On Hold"
-    },
-    {
-      "name": "Chickadee Conveyor",
-      "status": "On Hold"
-    },
-    {
-      "name": "Gad 2",
       "status": "Open"
     },
     {
+      "name": "Baby Thunder",
+      "status": "Closed"
+    },
+    {
+      "name": "Baby Thunder Conveyor",
+      "status": "Closed"
+    },
+    {
+      "name": "Baldy",
+      "status": "Closed"
+    },
+    {
+      "name": "Chickadee",
+      "status": "Open"
+    },
+    {
+      "name": "Chickadee Conveyor",
+      "status": "Closed"
+    },
+    {
+      "name": "Gad 2",
+      "status": "Closed"
+    },
+    {
       "name": "Gadzoom",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Mid-Gad",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Mineral Basin",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Peruvian",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Peruvian Tunnel",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Wilbere",
-      "status": "On Hold"
+      "status": "Open"
     }
   ],
   "trails": []
