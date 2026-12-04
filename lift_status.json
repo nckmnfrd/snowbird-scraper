@@ -1,65 +1,65 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-04T02:01:26.416393+00:00",
+  "updated_at_utc": "2026-12-03T22:46:33.860164+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder Conveyor",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Baldy",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Chickadee",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Chickadee Conveyor",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Gad 2",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Gadzoom",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Mid-Gad",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Mineral Basin",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Peruvian",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Peruvian Tunnel",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Wilbere",
-      "status": "Expected"
+      "status": "Open"
     }
   ],
   "trails": []
