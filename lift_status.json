@@ -1,13 +1,13 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-10T17:41:03.831406+00:00",
+  "updated_at_utc": "2026-12-10T17:46:13.714065+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Chickadee",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Chickadee Conveyor",
@@ -35,11 +35,11 @@
     },
     {
       "name": "Gadzoom",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Mid-Gad",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Wilbere",
-      "status": "Expected"
+      "status": "Open"
     }
   ],
   "trails": []
