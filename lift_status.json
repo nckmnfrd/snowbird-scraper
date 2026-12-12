@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-12T22:31:15.148542+00:00",
+  "updated_at_utc": "2026-12-12T22:36:06.872487+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -47,7 +47,7 @@
     },
     {
       "name": "Mineral Basin",
-      "status": "Closed"
+      "status": "Expected"
     },
     {
       "name": "Peruvian",
