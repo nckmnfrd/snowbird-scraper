@@ -1,13 +1,13 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-12T15:45:48.461318+00:00",
+  "updated_at_utc": "2026-12-12T15:51:14.103497+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder",
@@ -23,11 +23,11 @@
     },
     {
       "name": "Chickadee",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Chickadee Conveyor",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Gad 2",
@@ -35,11 +35,11 @@
     },
     {
       "name": "Gadzoom",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
-      "status": "Expected"
+      "status": "Open"
     },
     {
       "name": "Mid-Gad",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Mineral Basin",
-      "status": "Expected"
+      "status": "On Hold"
     },
     {
       "name": "Peruvian",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Wilbere",
-      "status": "Expected"
+      "status": "Open"
     }
   ],
   "trails": []
