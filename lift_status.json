@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-12T23:30:52.081177+00:00",
+  "updated_at_utc": "2026-12-12T23:36:14.621407+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -59,7 +59,7 @@
     },
     {
       "name": "Wilbere",
-      "status": "Open"
+      "status": "Expected"
     }
   ],
   "trails": []
