@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-14T23:01:01.863413+00:00",
+  "updated_at_utc": "2026-12-14T23:06:15.741450+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -27,7 +27,7 @@
     },
     {
       "name": "Chickadee Conveyor",
-      "status": "Open"
+      "status": "Expected"
     },
     {
       "name": "Gad 2",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Gadzoom",
-      "status": "Open"
+      "status": "Expected"
     },
     {
       "name": "Little Cloud",
