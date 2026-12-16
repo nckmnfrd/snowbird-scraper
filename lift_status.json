@@ -1,13 +1,13 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-16T16:31:01.552501+00:00",
+  "updated_at_utc": "2026-12-16T16:36:13.265833+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
   "lifts": [
     {
       "name": "Aerial Tram",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder",
@@ -31,11 +31,11 @@
     },
     {
       "name": "Gad 2",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Gadzoom",
-      "status": "On Hold"
+      "status": "Open"
     },
     {
       "name": "Little Cloud",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Wilbere",
-      "status": "On Hold"
+      "status": "Open"
     }
   ],
   "trails": []
