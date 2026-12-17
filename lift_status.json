@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-17T14:41:00.672067+00:00",
+  "updated_at_utc": "2026-12-17T14:45:51.045041+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -43,7 +43,7 @@
     },
     {
       "name": "Mid-Gad",
-      "status": "Closed"
+      "status": "Expected"
     },
     {
       "name": "Mineral Basin",
@@ -51,11 +51,11 @@
     },
     {
       "name": "Peruvian",
-      "status": "Closed"
+      "status": "Expected"
     },
     {
       "name": "Peruvian Tunnel",
-      "status": "Closed"
+      "status": "Expected"
     },
     {
       "name": "Wilbere",
