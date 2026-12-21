@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-21T17:10:50.516329+00:00",
+  "updated_at_utc": "2026-12-21T17:15:53.178483+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -11,11 +11,11 @@
     },
     {
       "name": "Baby Thunder",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Baby Thunder Conveyor",
-      "status": "Closed"
+      "status": "Open"
     },
     {
       "name": "Baldy",
