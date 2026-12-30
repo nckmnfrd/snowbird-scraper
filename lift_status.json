@@ -1,6 +1,6 @@
 {
   "source": "https://www.snowbird.com/the-mountain/mountain-report/lift-trail-report/",
-  "updated_at_utc": "2026-12-30T20:35:46.210568+00:00",
+  "updated_at_utc": "2026-12-30T20:40:55.262488+00:00",
   "lift_count": 14,
   "trail_count": 0,
   "total_count": 14,
@@ -19,7 +19,7 @@
     },
     {
       "name": "Baldy",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Chickadee",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Mineral Basin",
-      "status": "On Hold"
+      "status": "Closed"
     },
     {
       "name": "Peruvian",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Peruvian Tunnel",
-      "status": "On Hold"
+      "status": "Expected"
     },
     {
       "name": "Wilbere",
